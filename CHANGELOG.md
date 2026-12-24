@@ -11,6 +11,8 @@ This file starts at 0.9.1. For earlier releases see the
 
 ## [Unreleased]
 
+## [0.9.2] - 2026-12-24
+
 ### Changed
 
 - Echo requests are built in place instead of being copied out of their own
@@ -84,5 +86,6 @@ A bug-fix release. No public API was changed or removed.
   1.85.0, `cargo audit`, and a build matrix over Linux, macOS and Windows. Tests
   requiring a real ICMP socket run in their own job.
 
-[Unreleased]: https://github.com/kolapapa/surge-ping/compare/0.9.1...HEAD
+[Unreleased]: https://github.com/kolapapa/surge-ping/compare/0.9.2...HEAD
+[0.9.2]: https://github.com/kolapapa/surge-ping/compare/0.9.1...0.9.2
 [0.9.1]: https://github.com/kolapapa/surge-ping/compare/0.9.0...0.9.1
